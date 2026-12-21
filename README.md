@@ -113,6 +113,11 @@ Founded Oct 2026. Phone shops, pharmacies, restaurants and mini-marts sign in wi
 | Shop Watch | Flags voids and refunds by staff |
 | Reports | Daily reports, P&L and debt tracking |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ink-logo-dark.svg">
+  <img src="assets/ink-logo-light.svg" alt="Ink" height="72">
+</picture>
+
 **Ink** — a cross-platform command bar with a Rust core and React UI (Tauri). Source is private for now.
 
 **codebase-qa** — chat with any GitHub repository using natural language. A fully local assistant (RAG + ReAct agents, AST-aware indexing, Ollama) that answers with pointers to the actual files.

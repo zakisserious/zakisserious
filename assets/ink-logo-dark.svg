@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200" width="460" height="200" role="img" aria-label="Ink">
+<title>Ink</title>
+<g transform="translate(100,100) scale(3.846)">
+<defs>
+<linearGradient id="bd" x1="0" y1="-13" x2="0" y2="13" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2c2b32"/><stop offset="1" stop-color="#131217"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="-13" x2="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="sd" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.6" flood-color="#000000" flood-opacity=".7"/></filter>
+<filter id="ed" x="-200%" y="-100%" width="500%" height="300%"><feGaussianBlur stdDeviation="1.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="md" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="0" dy=".5" stdDeviation=".9" flood-color="#000000" flood-opacity=".5"/></filter>
+<clipPath id="cd"><circle r="13"/></clipPath>
+</defs>
+<g filter="url(#sd)"><circle r="13" fill="url(#bd)"/></g>
+<circle r="13" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width=".6"/>
+<rect x="-13" y="-13" width="26" height="13" fill="url(#gd)" clip-path="url(#cd)"/>
+<g fill="#f4f4f7" filter="url(#ed)"><rect x="-5" y="-4" width="2.8" height="7" rx="1.4"/><rect x="2.2" y="-4" width="2.8" height="7" rx="1.4"/></g>
+<circle cx="-15.5" cy="6.5" r="2.9" fill="#f4f4f7" stroke="#141318" stroke-opacity=".4" stroke-width=".35" filter="url(#md)"/>
+<circle cx="16" cy="-7.5" r="2.9" fill="#f4f4f7" stroke="#141318" stroke-opacity=".4" stroke-width=".35" filter="url(#md)"/>
+<circle cx="3" cy="17.5" r="2.6" fill="#f4f4f7" stroke="#141318" stroke-opacity=".4" stroke-width=".35" filter="url(#md)"/>
+</g>
+<g transform="translate(215,41)">
+<defs><filter id="wd" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#f4f4f7" filter="url(#wd)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 56 V108"/>
+<path d="M62 108 V56 M62 84 C62 62 74 52 92 52 C110 52 122 62 122 84 V108"/>
+<path d="M164 108 V10 M206 54 L168 88 M184 76 L210 108"/>
+</g>
+<circle cx="20" cy="22" r="14" fill="#f4f4f7" filter="url(#wd)"/>
+</g>
+</svg>
