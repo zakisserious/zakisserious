@@ -1,6 +1,8 @@
 <a href="https://zakisserious.github.io"><img src="assets/hero.svg" alt="Zakaria, full-stack developer and AI engineer, founder of ZavaPOS. Open to work." width="100%"/></a>
 
-Full-stack and AI engineer from Nairobi. I built [ZavaPOS](https://zavapos.org), a point of sale for small shops that's live today, and I'm building Ink, a launcher that can see your screen. CS degree done, April 2026. Available for full-time roles and ready to relocate.
+Most point-of-sale software wasn't built for a phone shop in Nairobi, so I built one. [ZavaPOS](https://zavapos.org) takes M-Pesa, tracks every IMEI and expiry date, flags staff voids and refunds, and keeps selling when the internet drops. It's live now.
+
+I'm also building Ink, a launcher that sees your screen and points you at the answer, in Rust and Tauri with two teammates. I'm a full-stack and AI engineer in Nairobi, finished my CS degree in April 2026, and I'm available for full-time roles and ready to relocate.
 
 <p>
 <a href="https://zakisserious.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
