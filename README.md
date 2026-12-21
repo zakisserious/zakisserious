@@ -1,6 +1,6 @@
 <a href="https://zakisserious.github.io"><img src="assets/hero.svg" alt="Zakaria, full-stack developer and AI engineer, founder of ZavaPOS. Open to work." width="100%"/></a>
 
-Zakaria, software developer from Nairobi, looking to move to the Gulf. I built [ZavaPOS](https://zavapos.org), a till for small shops that's live now, and I'm building Ink, a launcher that can see your screen. I finished my CS degree in April 2026. I'm after a full-time full-stack or AI engineering role in the GCC.
+Full-stack and AI engineer from Nairobi. I built [ZavaPOS](https://zavapos.org), a point of sale for small shops that's live today, and I'm building Ink, a launcher that can see your screen. CS degree done, April 2026. Available for full-time roles and ready to relocate.
 
 <p>
 <a href="https://zakisserious.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
