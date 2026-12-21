@@ -4,6 +4,13 @@ I'm Zakaria, a full-stack and AI engineer from Nairobi. I like building things e
 
 Right now I'm running [ZavaPOS](https://zavapos.org), a point of sale I started in October 2026 and put live for small shops, and building Ink, a launcher with screen-aware AI, with two teammates. I'm looking for a full-time role where I keep shipping, and I'm ready to relocate.
 
+<p>
+<a href="https://zakisserious.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
+<a href="https://zakisserious.github.io/resume.html"><img src="assets/btn-resume.svg" alt="Resume" height="44"/></a>
+<a href="https://www.linkedin.com/in/zakaria-omar-21b0b729b/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
+<a href="mailto:zakaria.m.omar@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"/></a>
+</p>
+
 &nbsp;
 
 ## ZavaPOS
