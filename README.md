@@ -93,6 +93,13 @@ $ status --current
 
 <summary><h2 style="display:inline-block"><code>~/focus</code> — What I'm Building</h2></summary>
 
+<a href="https://zavapos.org">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/zavapos-wordmark-dark.svg">
+    <img src="assets/zavapos-wordmark-light.svg" alt="ZavaPOS" height="64">
+  </picture>
+</a>
+
 **[ZavaPOS](https://zavapos.org)** — a point-of-sale built for independent shops in Kenya.
 
 Founded Oct 2026. Phone shops, pharmacies, restaurants and mini-marts sign in with a PIN from any browser, with nothing to install. Built on Laravel and Vue, offline-first.
@@ -121,6 +128,10 @@ Founded Oct 2026. Phone shops, pharmacies, restaurants and mini-marts sign in wi
 | Project | What it does |
 | :------ | :----------- |
 | [ZavaPOS](https://zavapos.org) <br> <img src="https://img.shields.io/badge/Laravel%20%2B%20Vue-live-00ff9f?style=flat"/> | Offline-first POS for small businesses in Kenya (stock, IMEI, restaurant mode, M-Pesa refs) |
+| [lowdock](https://github.com/zakisserious/lowdock) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/lowdock?style=flat"/> | macOS-style dock for Hyprland that takes its colours from your theme |
+| [DGIT](https://github.com/zakisserious/dgit) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/dgit?style=flat"/> | Gamified site for learning practical AI skills (XP, streaks, role tracks) |
+| [zava](https://github.com/zakisserious/zava) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/zava?style=flat"/> | Console audio visualizer in pure Rust, in the spirit of CAVA |
+| [hindis](https://github.com/zakisserious/hindis) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/hindis?style=flat"/> | Website for the Hindis education organization (Next.js, TypeScript) |
 | [codebase-qa](https://github.com/zakisserious/codebase-qa) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/codebase-qa?style=flat"/> | Local AI assistant to chat with any GitHub repo (RAG + ReAct agents) |
 | [pathfinder](https://github.com/zakisserious/pathfinder) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/pathfinder?style=flat"/> | Interactive pathfinding visualizer with 9 algorithms |
 | [Artists-Evolution-Data](https://github.com/zakisserious/Artists-Evolution-Data) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/Artists-Evolution-Data?style=flat"/> | Trace an artist's breakout era through interactive data viz |
