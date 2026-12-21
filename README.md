@@ -6,6 +6,9 @@
   <a href="https://zakisserious.github.io">
     <img src="https://img.shields.io/badge/Portfolio-Visit-00ff9f?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
+  <a href="https://zavapos.org">
+    <img src="https://img.shields.io/badge/ZavaPOS-zavapos.org-111111?style=for-the-badge"/>
+  </a>
   <a href="https://www.linkedin.com/in/zakaria-omar-21b0b729b/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
@@ -14,9 +17,29 @@
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00FF9F&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;AI+Engineer;Building+Developer+Tools;Local+LLMs+%7C+RAG+%7C+Agents;Always+Shipping." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00FF9F&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;AI+Engineer;Founder+%40+ZavaPOS;Building+Developer+Tools;Local+LLMs+%7C+RAG+%7C+Agents;Open+to+GCC+%7C+Remote+%7C+Kenya+roles" />
 
 </div>
+
+---
+
+<details open>
+
+<summary><h2 style="display:inline-block"><code>~/now</code> — What I'm Up To</h2></summary>
+
+```text
+$ whoami
+zakaria — full-stack dev & AI engineer, Nairobi, Kenya
+
+$ status --current
+▸ founder         ZavaPOS — offline-first POS for small businesses in Kenya
+▸ building        clinic management system @ Walaal Centre & Diagnostics
+▸ engineering     web platform + AI tooling @ Hindis
+▸ graduated       BSc Computer Science (Hons), Asia Pacific University — Apr 2026
+▸ open to         full-time, contract, relocation (GCC · Europe · North America)
+```
+
+</details>
 
 ---
 
@@ -27,19 +50,19 @@
 **Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,cs,sql"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,rust,java,cpp,cs,sql"/>
 </p>
 
 **Frontend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css,vite"/>
 </p>
 
 **Backend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,laravel,php"/>
 </p>
 
 **Databases**
@@ -54,7 +77,7 @@
 <img src="https://skillicons.dev/icons?i=tensorflow,opencv"/>
 </p>
 
-**Also:** LangChain, Ollama, ChromaDB, Local LLMs, RAG, ReAct Agents
+**Also:** LangChain, Ollama, ChromaDB, Local LLMs, RAG, ReAct Agents, Tauri, Solidity, Hardhat, Web3.js
 
 **Cloud & DevOps**
 
@@ -70,16 +93,22 @@
 
 <summary><h2 style="display:inline-block"><code>~/focus</code> — What I'm Building</h2></summary>
 
-**codebase-qa** — chat with any GitHub repository using natural language.
+**[ZavaPOS](https://zavapos.org)** — a point-of-sale built for independent shops in Kenya.
 
-A fully local AI assistant powered by RAG and ReAct agents. Ask anything about a codebase and get answers that point to the actual files.
+Founded Oct 2026. Phone shops, pharmacies, restaurants and mini-marts sign in with a PIN from any browser, with nothing to install. Built on Laravel and Vue, offline-first.
 
 | Capability | What it does |
 | :--------- | :----------- |
-| AST-aware indexing | Understands code structure, not just text |
-| Ollama support | Runs entirely on local LLMs |
-| Semantic retrieval | Finds the most relevant code fast |
-| Fully local | Nothing ever leaves your machine |
+| Stock & expiry batches | Tracks inventory down to the batch |
+| IMEI / serial control | Built for phone shops |
+| Restaurant mode | Tables and a kitchen display |
+| Mobile-money references | Records M-Pesa payments against sales |
+| Shop Watch | Flags voids and refunds by staff |
+| Reports | Daily reports, P&L and debt tracking |
+
+**Ink** — a cross-platform command bar with a Rust core and React UI (Tauri). Source is private for now.
+
+**codebase-qa** — chat with any GitHub repository using natural language. A fully local assistant (RAG + ReAct agents, AST-aware indexing, Ollama) that answers with pointers to the actual files.
 
 </details>
 
@@ -91,6 +120,7 @@ A fully local AI assistant powered by RAG and ReAct agents. Ask anything about a
 
 | Project | What it does |
 | :------ | :----------- |
+| [ZavaPOS](https://zavapos.org) <br> <img src="https://img.shields.io/badge/Laravel%20%2B%20Vue-live-00ff9f?style=flat"/> | Offline-first POS for small businesses in Kenya (stock, IMEI, restaurant mode, M-Pesa refs) |
 | [codebase-qa](https://github.com/zakisserious/codebase-qa) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/codebase-qa?style=flat"/> | Local AI assistant to chat with any GitHub repo (RAG + ReAct agents) |
 | [pathfinder](https://github.com/zakisserious/pathfinder) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/pathfinder?style=flat"/> | Interactive pathfinding visualizer with 9 algorithms |
 | [Artists-Evolution-Data](https://github.com/zakisserious/Artists-Evolution-Data) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/Artists-Evolution-Data?style=flat"/> | Trace an artist's breakout era through interactive data viz |
@@ -108,10 +138,13 @@ Quick wins from the terminal log:
 ```text
 $ git log --oneline --achievements
 
+✓ founded    ZavaPOS — live POS for Kenyan small businesses (Oct 2026)
+✓ graduated  BSc Computer Science (Hons), APU — Apr 2026
 ✓ mentor     200+ students in programming fundamentals
 ✓ built      codebase-qa — local AI developer tool (RAG + ReAct)
 ✓ shipped    blockchain certificate verification system
 ✓ deployed   pathfinder visualizer (9 algorithms)
+✓ building   clinic management system for Walaal Centre & Diagnostics
 ```
 
 </details>
