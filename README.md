@@ -3,218 +3,124 @@
 <img src="header.svg" alt="Hi, I'm Zakaria — Full-Stack Developer" width="100%"/>
 
 <p>
-  <a href="https://zakisserious.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-00ff9f?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://zavapos.org">
-    <img src="https://img.shields.io/badge/ZavaPOS-zavapos.org-111111?style=for-the-badge"/>
-  </a>
-  <a href="https://www.linkedin.com/in/zakaria-omar-21b0b729b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:zakaria.m.omar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="https://zakisserious.github.io"><img src="https://img.shields.io/badge/Portfolio-zakisserious.github.io-00ff9f?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+  <a href="https://zavapos.org"><img src="https://img.shields.io/badge/ZavaPOS-zavapos.org-FFB300?style=for-the-badge&logoColor=black"/></a>
+  <a href="https://www.linkedin.com/in/zakaria-omar-21b0b729b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+  <a href="mailto:zakaria.m.omar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00FF9F&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;AI+Engineer;Founder+%40+ZavaPOS;Building+Developer+Tools;Local+LLMs+%7C+RAG+%7C+Agents;Open+to+GCC+%7C+Remote+%7C+Kenya+roles" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00FF9F&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;AI+Engineer;Founder+%40+ZavaPOS;Building+Developer+Tools;Local+LLMs+%7C+RAG+%7C+Agents;Always+Shipping" alt="Full-Stack Developer · AI Engineer · Founder @ ZavaPOS"/>
+
+<br/>
+
+<img src="assets/open-to-work.svg" alt="Open to work: full-stack, AI/LLM and backend roles in the GCC, Europe and North America" width="100%"/>
 
 </div>
 
----
+<br/>
 
-<details open>
+<h2 align="center">Right now</h2>
 
-<summary><h2 style="display:inline-block"><code>~/now</code> — What I'm Up To</h2></summary>
+<div align="center">
+  <img src="assets/now.svg" alt="Founder of ZavaPOS. Building a clinic system at Walaal. Engineering at Hindis. Shipping Ink." width="100%"/>
+</div>
 
-```text
-$ whoami
-zakaria — full-stack dev & AI engineer, Nairobi, Kenya
+<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<br/>
 
-$ status --current
-▸ founder         ZavaPOS — offline-first POS for small businesses in Kenya
-▸ building        clinic management system @ Walaal Centre & Diagnostics
-▸ engineering     web platform + AI tooling @ Hindis
-▸ graduated       BSc Computer Science (Hons), Asia Pacific University — Apr 2026
-▸ open to         full-time, contract, relocation (GCC · Europe · North America)
-```
+<h2 align="center">Featured work</h2>
 
-</details>
-
----
-
-<details open>
-
-<summary><h2 style="display:inline-block"><code>~/toolbox</code> — My Toolbox</h2></summary>
-
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,rust,java,cpp,cs,sql"/>
+<p align="center">
+  <a href="https://zavapos.org"><img src="assets/card-zavapos.svg" width="49%" alt="ZavaPOS: offline-first point of sale for Kenyan shops"/></a>
+  <a href="https://zakisserious.github.io"><img src="assets/card-ink.svg" width="49%" alt="Ink: a launcher with screen-aware AI"/></a>
+  <a href="https://github.com/zakisserious/codebase-qa"><img src="assets/card-codebase-qa.svg" width="49%" alt="codebase-qa: chat with any GitHub repository"/></a>
+  <a href="https://github.com/zakisserious/lowdock"><img src="assets/card-lowdock.svg" width="49%" alt="lowdock: a macOS-style dock for Hyprland"/></a>
 </p>
 
-**Frontend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css,vite"/>
-</p>
-
-**Backend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,laravel,php"/>
-</p>
-
-**Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
-</p>
-
-**AI**
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv"/>
-</p>
-
-**Also:** LangChain, Ollama, ChromaDB, Local LLMs, RAG, ReAct Agents, Tauri, Solidity, Hardhat, Web3.js
-
-**Cloud & DevOps**
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,aws,linux,git"/>
-</p>
-
-</details>
-
----
-
-<details>
-
-<summary><h2 style="display:inline-block"><code>~/focus</code> — What I'm Building</h2></summary>
-
-<a href="https://zavapos.org">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/zavapos-wordmark-dark.svg">
-    <img src="assets/zavapos-wordmark-light.svg" alt="ZavaPOS" height="64">
+    <img src="assets/zavapos-wordmark-light.svg" alt="ZavaPOS" height="46">
   </picture>
-</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ink-logo-dark.svg">
+    <img src="assets/ink-logo-light.svg" alt="Ink" height="46">
+  </picture>
+</div>
 
-**[ZavaPOS](https://zavapos.org)** — a point-of-sale built for independent shops in Kenya.
+<br/>
 
-Founded Oct 2026. Phone shops, pharmacies, restaurants and mini-marts sign in with a PIN from any browser, with nothing to install. Built on Laravel and Vue, offline-first.
+### More things I've built
 
-| Capability | What it does |
-| :--------- | :----------- |
-| Stock & expiry batches | Tracks inventory down to the batch |
-| IMEI / serial control | Built for phone shops |
-| Restaurant mode | Tables and a kitchen display |
-| Mobile-money references | Records M-Pesa payments against sales |
-| Shop Watch | Flags voids and refunds by staff |
-| Reports | Daily reports, P&L and debt tracking |
+| Project | What it is | Stack |
+| :------ | :--------- | :---- |
+| [**DGIT**](https://github.com/zakisserious/dgit) | Gamified site for learning practical AI skills: role tracks, XP, streaks and a prompt vault | <img src="https://img.shields.io/github/languages/top/zakisserious/dgit?style=flat-square"/> |
+| [**zava**](https://github.com/zakisserious/zava) | Console audio visualizer in pure Rust, in the spirit of CAVA | <img src="https://img.shields.io/github/languages/top/zakisserious/zava?style=flat-square"/> |
+| [**hindis**](https://github.com/zakisserious/hindis) | Website for the Hindis education organization | <img src="https://img.shields.io/github/languages/top/zakisserious/hindis?style=flat-square"/> |
+| [**pathfinder**](https://github.com/zakisserious/pathfinder) | Interactive visualizer for nine pathfinding algorithms, A\* and Dijkstra included | <img src="https://img.shields.io/github/languages/top/zakisserious/pathfinder?style=flat-square"/> |
+| [**Artists-Evolution-Data**](https://github.com/zakisserious/Artists-Evolution-Data) | Trace an artist's breakout era through interactive data viz | <img src="https://img.shields.io/github/languages/top/zakisserious/Artists-Evolution-Data?style=flat-square"/> |
+| **Certificate verification** | Final-year project: academic certificate verification on GoQuorum, with ML checks to flag forgeries | Solidity · Python |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ink-logo-dark.svg">
-  <img src="assets/ink-logo-light.svg" alt="Ink" height="72">
-</picture>
+<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<br/>
 
-**Ink** — a cross-platform command bar with a Rust core and React UI (Tauri). Source is private for now.
+<h2 align="center">Experience</h2>
 
-**codebase-qa** — chat with any GitHub repository using natural language. A fully local assistant (RAG + ReAct agents, AST-aware indexing, Ollama) that answers with pointers to the actual files.
+| When | Role | Where |
+| :--- | :--- | :---- |
+| Oct 2026 → | **Founder** · ZavaPOS, a POS for small businesses in Kenya | [zavapos.org](https://zavapos.org) |
+| Aug 2026 → | **Member of Technical Staff** · clinic management system | Walaal Centre & Diagnostics |
+| Mar 2026 → | **Software Engineer & Knowledge Management Officer** · web platform and AI tooling | Hindis |
+| Jul 2024 – Jul 2025 | **Web Developer & Trainer Assistant** | Kidocode, Kuala Lumpur |
 
-</details>
+**Education** · BSc Computer Science (Hons), Asia Pacific University, graduated Apr 2026 · Diploma in Business IT, Strathmore University
 
----
+**Mentoring** · 200+ students taught programming fundamentals
 
-<details>
+**Languages** · English and Somali (native) · Swahili (fluent) · Arabic (basic)
 
-<summary><h2 style="display:inline-block"><code>~/projects</code> — Featured Projects</h2></summary>
+<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<br/>
 
-| Project | What it does |
-| :------ | :----------- |
-| [ZavaPOS](https://zavapos.org) <br> <img src="https://img.shields.io/badge/Laravel%20%2B%20Vue-live-00ff9f?style=flat"/> | Offline-first POS for small businesses in Kenya (stock, IMEI, restaurant mode, M-Pesa refs) |
-| [lowdock](https://github.com/zakisserious/lowdock) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/lowdock?style=flat"/> | macOS-style dock for Hyprland that takes its colours from your theme |
-| [DGIT](https://github.com/zakisserious/dgit) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/dgit?style=flat"/> | Gamified site for learning practical AI skills (XP, streaks, role tracks) |
-| [zava](https://github.com/zakisserious/zava) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/zava?style=flat"/> | Console audio visualizer in pure Rust, in the spirit of CAVA |
-| [hindis](https://github.com/zakisserious/hindis) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/hindis?style=flat"/> | Website for the Hindis education organization (Next.js, TypeScript) |
-| [codebase-qa](https://github.com/zakisserious/codebase-qa) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/codebase-qa?style=flat"/> | Local AI assistant to chat with any GitHub repo (RAG + ReAct agents) |
-| [pathfinder](https://github.com/zakisserious/pathfinder) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/pathfinder?style=flat"/> | Interactive pathfinding visualizer with 9 algorithms |
-| [Artists-Evolution-Data](https://github.com/zakisserious/Artists-Evolution-Data) <br> <img src="https://img.shields.io/github/languages/top/zakisserious/Artists-Evolution-Data?style=flat"/> | Trace an artist's breakout era through interactive data viz |
-
-</details>
-
----
-
-<details>
-
-<summary><h2 style="display:inline-block"><code>~/achievements</code> — Some Things I'm Proud Of</h2></summary>
-
-Quick wins from the terminal log:
-
-```text
-$ git log --oneline --achievements
-
-✓ founded    ZavaPOS — live POS for Kenyan small businesses (Oct 2026)
-✓ graduated  BSc Computer Science (Hons), APU — Apr 2026
-✓ mentor     200+ students in programming fundamentals
-✓ built      codebase-qa — local AI developer tool (RAG + ReAct)
-✓ shipped    blockchain certificate verification system
-✓ deployed   pathfinder visualizer (9 algorithms)
-✓ building   clinic management system for Walaal Centre & Diagnostics
-```
-
-</details>
-
----
-
-<details>
-
-<summary><h2 style="display:inline-block"><code>~/roadmap</code> — Currently Learning</h2></summary>
-
-Always learning — here's what's on the plate:
-
-| Topic | Progress | Why |
-| :---- | :------- | :--- |
-| AI Agents | ▓▓▓▓░░░░░░ | autonomous, tool-using systems |
-| Rust | ▓▓░░░░░░░░ | fast, safe systems programming |
-| Distributed Systems | ▓▓▓░░░░░░░ | software that scales |
-| Code Intelligence | ▓▓▓▓░░░░░░ | understanding code programmatically |
-| Compiler Tooling | ▓▓░░░░░░░░ | the machinery behind languages |
-
-**Philosophy**
-
-> Software should feel effortless. Fast. Beautiful. Useful.
-
-</details>
-
----
-
-<details>
-
-<summary><h2 style="display:inline-block"><code>~/contact</code> — Let's Connect</h2></summary>
+<h2 align="center">Toolbox</h2>
 
 <div align="center">
 
-<a href="https://zakisserious.github.io">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00ff9f?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<img src="https://skillicons.dev/icons?i=js,ts,python,rust,java,cpp,cs,sql&perline=8"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css,vite,nodejs,express,flask,laravel,php&perline=12"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,aws,linux,git,tensorflow,opencv&perline=8"/>
 
-<a href="mailto:zakaria.m.omar@gmail.com">
-<img src="https://img.shields.io/badge/Email-zakaria.m.omar%40gmail.com-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/zakaria-omar-21b0b729b/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+<sub>**AI** &nbsp;LangChain · Ollama · ChromaDB · RAG · ReAct agents · local LLMs &nbsp;|&nbsp; **Also** &nbsp;Tauri · Solidity · Hardhat · Web3.js · REST APIs</sub>
 
 </div>
 
-</details>
+<br/>
 
----
+<h3 align="center">Learning next</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-deeper-DEA584?style=flat-square&logo=rust&logoColor=black"/>
+  <img src="https://img.shields.io/badge/AI%20agents-tool--using%20systems-00ff9f?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Distributed%20systems-scaling-00e5ff?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Compiler%20tooling-how%20languages%20work-8b7dff?style=flat-square"/>
+</p>
+
+<br/>
 
 <div align="center">
 
-<sub>*SYSTEM: ONLINE · always shipping_*</sub>
+> *Software should feel effortless. Fast. Beautiful. Useful.*
+
+<a href="https://zakisserious.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-00ff9f?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="mailto:zakaria.m.omar@gmail.com"><img src="https://img.shields.io/badge/Email-zakaria.m.omar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/zakaria-omar-21b0b729b/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+
+<sub>SYSTEM: ONLINE · Nairobi, Kenya · always shipping</sub>
 
 </div>
