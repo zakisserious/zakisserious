@@ -56,7 +56,6 @@ A launcher with screen-aware AI. Press a hotkey, search your apps and files, run
 | [**zava**](https://github.com/zakisserious/zava) | A console audio visualizer in pure Rust, in the spirit of CAVA. <br/> <img src="https://img.shields.io/github/languages/top/zakisserious/zava?style=flat-square&labelColor=171310&color=d93a1c"/> <br/><br/> <img src="https://raw.githubusercontent.com/zakisserious/zava/master/docs/media/shot-hero.jpg" alt="zava visualizer bars in a terminal" width="440"/> |
 | [**pathfinder**](https://github.com/zakisserious/pathfinder) | A visualizer for nine pathfinding algorithms, including A\* and Dijkstra. <br/> <img src="https://img.shields.io/github/languages/top/zakisserious/pathfinder?style=flat-square&labelColor=171310&color=d93a1c"/> <br/><br/> <img src="assets/pathfinder.gif" alt="pathfinder: an algorithm exploring a grid and finding the shortest path" width="440"/> |
 | [**Artists-Evolution-Data**](https://github.com/zakisserious/Artists-Evolution-Data) | Trace an artist's popularity and discography over time with interactive charts. <br/> <img src="https://img.shields.io/github/languages/top/zakisserious/Artists-Evolution-Data?style=flat-square&labelColor=171310&color=d93a1c"/> |
-| **Certificate verification** | My final-year project: academic certificate verification on GoQuorum, with ML checks to flag forgeries. |
 
 &nbsp;
 
